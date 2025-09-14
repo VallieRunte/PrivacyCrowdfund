@@ -1,0 +1,43 @@
+{
+  "name": "privacy-crowdfund",
+  "version": "1.0.0",
+  "description": "Privacy Crowdfund - Confidential Collective Investment Platform using FHE encryption",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run scripts/deploy.js",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "npx hardhat run scripts/deploy-sepolia.js --network sepolia",
+    "node": "npx hardhat node",
+    "start-server": "node start-server.js",
+    "frontend": "cd frontend/public && npx http-server . -p 3000",
+    "coverage": "npx hardhat coverage",
+    "size-contracts": "npx hardhat size-contracts",
+    "build": "echo 'Building for Vercel deployment'",
+    "vercel-build": "echo 'Static files ready'"
+  },
+  "keywords": [
+    "ethereum",
+    "solidity",
+    "defi", 
+    "fhe",
+    "encryption",
+    "privacy",
+    "crowdfunding",
+    "investment",
+    "confidential"
+  ],
+  "author": "Privacy Crowdfund Team",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.0",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0",
+    "ethers": "^6.13.0",
+    "dotenv": "^16.4.0"
+  }
+}
